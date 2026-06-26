@@ -1,0 +1,16 @@
+app = "chemistry-quiz-bot"
+primary_region = "iad"
+
+[build]
+
+[mounts]
+  source = "chemistry_data"
+  destination = "/data"
+
+[processes]
+  bot = "python bot.py"
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256

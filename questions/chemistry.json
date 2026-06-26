@@ -1,0 +1,338 @@
+{
+  "organic_chemistry": {
+    "mcq": [
+      {
+        "question": "What is the functional group of alcohols?",
+        "options": ["\u2212OH", "\u2212COOH", "\u2212CHO", "\u2212NH\u2082"],
+        "answer": 0
+      },
+      {
+        "question": "Which of the following is the simplest alkane?",
+        "options": ["Ethane", "Methane", "Propane", "Butane"],
+        "answer": 1
+      },
+      {
+        "question": "How many carbon atoms are present in a benzene ring?",
+        "options": ["4", "5", "6", "8"],
+        "answer": 2
+      },
+      {
+        "question": "What is the general formula of alkenes?",
+        "options": ["C\u2099H\u2082\u2099\u208A\u2082", "C\u2099H\u2082\u2099", "C\u2099H\u2082\u2099\u208B\u2082", "C\u2099H\u2082\u2099\u208A\u2081"],
+        "answer": 1
+      },
+      {
+        "question": "Which reaction converts alcohols to alkenes?",
+        "options": ["Hydration", "Dehydration", "Hydrogenation", "Halogenation"],
+        "answer": 1
+      },
+      {
+        "question": "What is the functional group of carboxylic acids?",
+        "options": ["\u2212OH", "\u2212CHO", "\u2212COOH", "\u2212COOR"],
+        "answer": 2
+      },
+      {
+        "question": "Which type of isomerism occurs when compounds have the same molecular formula but different connectivity?",
+        "options": ["Geometric isomerism", "Optical isomerism", "Structural isomerism", "Tautomerism"],
+        "answer": 2
+      },
+      {
+        "question": "What is the IUPAC suffix for ketones?",
+        "options": ["\u2212al", "\u2212one", "\u2212ol", "\u2212oic acid"],
+        "answer": 1
+      }
+    ],
+    "fill_blank": [
+      {
+        "question": "The general formula of alkanes is ______.",
+        "answer": "CnH2n+2"
+      },
+      {
+        "question": "Ethanol is commonly known as ______ alcohol.",
+        "answer": ["ethyl", "ethyl alcohol"]
+      },
+      {
+        "question": "The process of converting unsaturated fats to saturated fats is called ______.",
+        "answer": ["hydrogenation", "catalytic hydrogenation"]
+      },
+      {
+        "question": "The functional group \u2212CHO is called ______.",
+        "answer": ["aldehyde", "aldehydic group"]
+      },
+      {
+        "question": "Polymerization of ethene produces ______.",
+        "answer": ["polyethene", "polyethylene", "polythene"]
+      },
+      {
+        "question": "Compounds with the same molecular formula but different structural arrangements are called ______.",
+        "answer": ["isomers", "structural isomers"]
+      },
+      {
+        "question": "The simplest aromatic hydrocarbon is ______.",
+        "answer": ["benzene"]
+      },
+      {
+        "question": "Vinegar contains ______ acid.",
+        "answer": ["acetic", "ethanoic"]
+      }
+    ],
+    "true_false": [
+      {
+        "question": "Benzene is an aromatic compound.",
+        "answer": true
+      },
+      {
+        "question": "Alkanes are more reactive than alkenes.",
+        "answer": false
+      },
+      {
+        "question": "Methane is the simplest hydrocarbon.",
+        "answer": true
+      },
+      {
+        "question": "All organic compounds contain oxygen.",
+        "answer": false
+      },
+      {
+        "question": "Alcohols can be oxidized to form carboxylic acids.",
+        "answer": true
+      },
+      {
+        "question": "Ethene has a triple bond between carbon atoms.",
+        "answer": false
+      },
+      {
+        "question": "Esters are formed by the reaction of an alcohol with a carboxylic acid.",
+        "answer": true
+      },
+      {
+        "question": "Polythene is a natural polymer.",
+        "answer": false
+      }
+    ]
+  },
+  "inorganic_chemistry": {
+    "mcq": [
+      {
+        "question": "What is the chemical symbol for gold?",
+        "options": ["Ag", "Au", "Go", "Gd"],
+        "answer": 1
+      },
+      {
+        "question": "Which gas is the most abundant in Earth's atmosphere?",
+        "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Argon"],
+        "answer": 2
+      },
+      {
+        "question": "What is the pH of pure water at 25\u00b0C?",
+        "options": ["0", "1", "7", "14"],
+        "answer": 2
+      },
+      {
+        "question": "Which metal is liquid at room temperature?",
+        "options": ["Sodium", "Mercury", "Iron", "Zinc"],
+        "answer": 1
+      },
+      {
+        "question": "What is the oxidation state of oxygen in hydrogen peroxide (H\u2082O\u2082)?",
+        "options": ["\u22122", "\u22121", "0", "+1"],
+        "answer": 1
+      },
+      {
+        "question": "Which element has the highest electronegativity?",
+        "options": ["Oxygen", "Nitrogen", "Fluorine", "Chlorine"],
+        "answer": 2
+      },
+      {
+        "question": "What is the common name for sodium chloride?",
+        "options": ["Baking soda", "Table salt", "Bleach", "Limestone"],
+        "answer": 1
+      },
+      {
+        "question": "Which acid is known as the king of chemicals?",
+        "options": ["Nitric acid", "Hydrochloric acid", "Sulfuric acid", "Phosphoric acid"],
+        "answer": 2
+      }
+    ],
+    "fill_blank": [
+      {
+        "question": "The chemical formula of common salt is ______.",
+        "answer": ["NaCl"]
+      },
+      {
+        "question": "The atomic number of carbon is ______.",
+        "answer": ["6", "six"]
+      },
+      {
+        "question": "An element with atomic number 11 is ______.",
+        "answer": ["sodium", "Na"]
+      },
+      {
+        "question": "The gas released when metals react with acids is ______.",
+        "answer": ["hydrogen", "H2", "hydrogen gas"]
+      },
+      {
+        "question": "Rust is chemically known as ______.",
+        "answer": ["iron oxide", "hydrated iron oxide", "Fe2O3"]
+      },
+      {
+        "question": "The molecular formula of sulfuric acid is ______.",
+        "answer": ["H2SO4"]
+      },
+      {
+        "question": "The most reactive metal in the reactivity series is ______.",
+        "answer": ["potassium", "K"]
+      },
+      {
+        "question": "Bleaching powder is chemically ______.",
+        "answer": ["calcium hypochlorite", "CaOCl2"]
+      }
+    ],
+    "true_false": [
+      {
+        "question": "Sodium is more reactive than gold.",
+        "answer": true
+      },
+      {
+        "question": "Diamond and graphite are allotropes of carbon.",
+        "answer": true
+      },
+      {
+        "question": "Helium is a diatomic molecule.",
+        "answer": false
+      },
+      {
+        "question": "Acids turn blue litmus paper red.",
+        "answer": true
+      },
+      {
+        "question": "Noble gases are highly reactive.",
+        "answer": false
+      },
+      {
+        "question": "The atomic radius decreases across a period.",
+        "answer": true
+      },
+      {
+        "question": "Bronze is an alloy of copper and zinc.",
+        "answer": false
+      },
+      {
+        "question": "Calcium carbonate is the main component of limestone.",
+        "answer": true
+      }
+    ]
+  },
+  "physical_chemistry": {
+    "mcq": [
+      {
+        "question": "What is the SI unit of energy?",
+        "options": ["Calorie", "Watt", "Joule", "Newton"],
+        "answer": 2
+      },
+      {
+        "question": "Which law relates pressure and volume at constant temperature?",
+        "options": ["Charles' law", "Boyle's law", "Avogadro's law", "Gay-Lussac's law"],
+        "answer": 1
+      },
+      {
+        "question": "The entropy of an isolated system always:",
+        "options": ["Decreases", "Remains constant", "Increases", "Becomes zero"],
+        "answer": 2
+      },
+      {
+        "question": "A catalyst affects the:",
+        "options": ["Equilibrium constant", "Activation energy", "Enthalpy change", "Free energy change"],
+        "answer": 1
+      },
+      {
+        "question": "Standard temperature is:",
+        "options": ["0\u00b0C", "25\u00b0C", "100\u00b0C", "273\u00b0C"],
+        "answer": 0
+      },
+      {
+        "question": "The rate constant of a first-order reaction has the unit:",
+        "options": ["mol L\u207b\u00b9 s\u207b\u00b9", "L mol\u207b\u00b9 s\u207b\u00b9", "s\u207b\u00b9", "mol\u00b2 L\u207b\u00b2 s\u207b\u00b9"],
+        "answer": 2
+      },
+      {
+        "question": "Which equation relates Gibbs free energy, enthalpy, and entropy?",
+        "options": ["\u0394G = \u0394H \u2212 T\u0394S", "\u0394G = \u0394H + T\u0394S", "\u0394G = T\u0394S \u2212 \u0394H", "\u0394G = \u0394H / T\u0394S"],
+        "answer": 0
+      },
+      {
+        "question": "What happens to the rate of reaction when temperature increases?",
+        "options": ["It decreases", "It remains same", "It increases", "It stops"],
+        "answer": 2
+      }
+    ],
+    "fill_blank": [
+      {
+        "question": "STP stands for Standard Temperature and ______.",
+        "answer": ["pressure", "Pressure"]
+      },
+      {
+        "question": "In an exothermic reaction, \u0394H is ______.",
+        "answer": ["negative", "negative value"]
+      },
+      {
+        "question": "The law of conservation of mass was given by ______.",
+        "answer": ["Lavoisier", "Antoine Lavoisier"]
+      },
+      {
+        "question": "The pH scale ranges from 0 to ______.",
+        "answer": ["14", "fourteen"]
+      },
+      {
+        "question": "At equilibrium, the rate of forward reaction equals the rate of ______ reaction.",
+        "answer": ["backward", "reverse", "backwards"]
+      },
+      {
+        "question": "The minimum energy required for a reaction to occur is called ______ energy.",
+        "answer": ["activation"]
+      },
+      {
+        "question": "A reaction that absorbs heat from the surroundings is called an ______ reaction.",
+        "answer": ["endothermic"]
+      },
+      {
+        "question": "One mole of any gas at STP occupies ______ liters.",
+        "answer": ["22.4", "22 point 4"]
+      }
+    ],
+    "true_false": [
+      {
+        "question": "Endothermic reactions absorb heat from the surroundings.",
+        "answer": true
+      },
+      {
+        "question": "The rate of reaction decreases with an increase in temperature.",
+        "answer": false
+      },
+      {
+        "question": "Gibbs free energy determines the spontaneity of a reaction.",
+        "answer": true
+      },
+      {
+        "question": "Pressure has no effect on gaseous equilibrium.",
+        "answer": false
+      },
+      {
+        "question": "Enthalpy is a state function.",
+        "answer": true
+      },
+      {
+        "question": "A positive \u0394G indicates a spontaneous reaction.",
+        "answer": false
+      },
+      {
+        "question": "Catalysts are consumed during a chemical reaction.",
+        "answer": false
+      },
+      {
+        "question": "Molarity is defined as moles of solute per liter of solution.",
+        "answer": true
+      }
+    ]
+  }
+}
