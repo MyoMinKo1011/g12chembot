@@ -7,8 +7,8 @@ primary_region = "iad"
   source = "chemistry_data"
   destination = "/data"
 
-[processes]
-  bot = "python bot.py"
+[env]
+  VOLUME_DATA_DIR = "/data"
 
 [[vm]]
   cpu_kind = "shared"
